@@ -325,11 +325,6 @@ export default function App() {
       {/* Main Invitation */}
       <main className="invite-main">
         <section className="card-frame">
-          <span className="corner corner-tl">☪</span>
-          <span className="corner corner-tr">☪</span>
-          <span className="corner corner-bl">☪</span>
-          <span className="corner corner-br">☪</span>
-
           <div className="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
           <div className="eyebrow">Wedding Invitation</div>
           <p className="invite-lead">
@@ -394,9 +389,9 @@ export default function App() {
               <h3 className="ceremony-name">{c.title}</h3>
               <p className="ceremony-desc">{c.description}</p>
               <div className="meta-list">
-                <div>📅 {c.date}</div>
-                <div>🕒 {c.time}</div>
-                <div>📍 {c.venue}</div>
+                <div>{c.date}</div>
+                <div>{c.time}</div>
+                <div>{c.venue}</div>
               </div>
               <div className="btn-row">
                 <a className="btn btn-emerald" href={c.mapUrl} target="_blank" rel="noopener noreferrer">
